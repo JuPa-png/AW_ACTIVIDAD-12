@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#saldo {
+  font-size: 24px;
+  color: rgb(128, 117, 0);
+  font-weight: bold;
+}
+
+#movimientos {
+  margin-top: 10px;
+  padding: 10px;
+  background: #ffffff;
+}
